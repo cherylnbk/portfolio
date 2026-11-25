@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Work — Cheryl Ng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-mark">CN</span>
+      <span class="nav-logo-name">Cheryl Ng</span>
+    </a>
+    <nav id="nav-menu">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#content">Content</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- PASSWORD GATE -->
+    <section id="password-gate" class="section gate-section">
+      <div class="container gate-container">
+        <div class="gate-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h1 class="gate-title">Professional Work</h1>
+        <p class="gate-desc">This section contains case studies and work samples from my professional career. Please enter the password to continue, or <a href="mailto:cherylnbk@gmail.com">reach out to me</a> to request access.</p>
+        <form id="gate-form" class="gate-form" autocomplete="off">
+          <div class="gate-input-wrap">
+            <input
+              id="gate-password"
+              type="password"
+              placeholder="Enter password"
+              class="gate-input"
+              autocomplete="current-password"
+              aria-label="Password"
+            />
+            <button type="submit" class="btn btn-primary">Unlock</button>
+          </div>
+          <p id="gate-error" class="gate-error" aria-live="polite"></p>
+        </form>
+        <a href="index.html" class="gate-back">← Back to portfolio</a>
+      </div>
+    </section>
+
+    <!-- PROTECTED CONTENT (hidden until correct password) -->
+    <section id="protected-content" class="hidden">
+
+      <section class="section hero" style="padding-top: 5rem; padding-bottom: 3rem;">
+        <div class="container">
+          <p class="hero-greeting">Professional Work</p>
+          <h1 class="hero-name" style="font-size: clamp(2rem, 4vw, 3rem);">Career Case Studies</h1>
+          <p class="hero-bio">A selection of projects and work samples from my professional career in Operations Excellence and Project Management.</p>
+          <a href="index.html" class="btn btn-ghost" style="margin-top: 0.5rem;">← Back to portfolio</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">01</span>
+            <div>
+              <h2 class="section-title">Work Samples</h2>
+              <p class="section-sub">Add your professional projects here.</p>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Add your professional work cards here -->
+            <article class="project-card project-featured">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag">Operations</span>
+                </div>
+                <h3 class="project-title">Project Title</h3>
+                <p class="project-desc">Add a description of this professional project here — the problem, your approach, and the outcome.</p>
+                <ul class="project-tech">
+                  <li>Process Design</li><li>Documentation</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag">Project Management</span>
+                </div>
+                <h3 class="project-title">Project Title</h3>
+                <p class="project-desc">Add a description of this professional project here.</p>
+                <ul class="project-tech">
+                  <li>Cross-functional</li><li>Collaboration</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">CN</span>
+      <p>Designed &amp; built by Cheryl Ng &mdash; <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // ── Password configuration ──────────────────────────────────
+    // Change this to your desired password before sharing the site.
+    const CORRECT_PASSWORD = "cheryl2025";
+    // ────────────────────────────────────────────────────────────
+
+    const SESSION_KEY = "pro_unlocked";
+
+    function unlock() {
+      document.getElementById("password-gate").classList.add("hidden");
+      document.getElementById("protected-content").classList.remove("hidden");
+    }
+
+    // Stay unlocked for the session
+    if (sessionStorage.getItem(SESSION_KEY) === "true") {
+      unlock();
+    }
+
+    document.getElementById("gate-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const input = document.getElementById("gate-password").value;
+      const error = document.getElementById("gate-error");
+
+      if (input === CORRECT_PASSWORD) {
+        sessionStorage.setItem(SESSION_KEY, "true");
+        unlock();
+      } else {
+        error.textContent = "Incorrect password. Try again, or email me for access.";
+        document.getElementById("gate-password").value = "";
+        document.getElementById("gate-password").focus();
+      }
+    });
+  </script>
+</body>
+</html>

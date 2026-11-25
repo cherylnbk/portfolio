@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheryl Ng — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-mark">CN</span>
+      <span class="nav-logo-name">Cheryl Ng</span>
+    </a>
+    <nav id="nav-menu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#content">Content</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO / ABOUT -->
+    <section id="about" class="section hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <p class="hero-greeting">👋 Hi, I'm</p>
+          <h1 class="hero-name">Cheryl Ng</h1>
+          <p class="hero-tagline">Operations &amp; Project Management</p>
+          <p class="hero-bio">
+            I am a structured creative who finds joy in making things more efficient,
+            beautiful, and easier to understand. With a background in Operations
+            Excellence and Project Management, I have spent the past few years helping
+            teams bring order to chaos through documentation, process design, and
+            cross-functional collaboration.
+          </p>
+          <p class="hero-bio" style="margin-top: -0.75rem;">
+            I am detail-oriented, dependable, and known for being the calm, organised
+            presence who keeps things moving, without the noise.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <img src="dp.png" alt="Cheryl Ng" class="avatar-img" />
+          </div>
+          <div class="hero-badges">
+            <span class="badge">Open to opportunities</span>
+            <span class="badge badge-plain">cherylnbk@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT ENERGISES ME -->
+    <section class="section section-alt energises">
+      <div class="container">
+        <h2 class="energises-title">What energises me</h2>
+        <ul class="energises-list">
+          <li>
+            <span class="energises-icon">⚙️</span>
+            <p>Turning messy systems into organised, efficient workflows</p>
+          </li>
+          <li>
+            <span class="energises-icon">📝</span>
+            <p>Writing clear, helpful documentation</p>
+          </li>
+          <li>
+            <span class="energises-icon">🚀</span>
+            <p>Enabling product and business teams to deliver maximum value to users</p>
+          </li>
+          <li>
+            <span class="energises-icon">✨</span>
+            <p>Designing workspaces and tools that are not only functional, but beautiful</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PERSONAL PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">01</span>
+          <div>
+            <h2 class="section-title">Personal Projects</h2>
+            <p class="section-sub">Productivity tools and templates I've built and shared publicly.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Locked: Professional Work -->
+          <article class="project-card project-featured project-locked">
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-tag project-tag-locked">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Password Required
+                </span>
+                <span class="locked-badge">Professional Work</span>
+              </div>
+              <h3 class="project-title">Professional Career</h3>
+              <p class="project-desc">Case studies and work samples from my professional career in Operations Excellence and Project Management. Password required to view.</p>
+              <a href="professional.html" class="btn btn-ghost btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Enter password to view
+              </a>
+            </div>
+          </article>
+
+          <!-- Notion: Daily Planning -->
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-tag">Notion Template</span>
+                <div class="project-links">
+                  <a href="https://productivitywithc.gumroad.com/" target="_blank" rel="noopener" aria-label="View on Gumroad" title="Gumroad">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Daily Planner Template</h3>
+              <p class="project-desc">A Notion template to help users plan their day with ease — view your daily schedule and to-dos all in one page, with a built-in notes section accessible at the click of a button.</p>
+              <ul class="project-tech">
+                <li>Notion</li><li>Productivity</li><li>Templates</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Notion: Job Search -->
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-tag">Notion Template</span>
+                <div class="project-links">
+                  <a href="https://productivitywithc.gumroad.com/" target="_blank" rel="noopener" aria-label="View on Gumroad" title="Gumroad">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Job Search Tracker</h3>
+              <p class="project-desc">A Notion template to help users track their job applications more efficiently — keep all your applications, statuses, and follow-ups organised in one place.</p>
+              <ul class="project-tech">
+                <li>Notion</li><li>Productivity</li><li>Templates</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT CREATION -->
+    <section id="content" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">02</span>
+          <div>
+            <h2 class="section-title">Content Creation</h2>
+            <p class="section-sub">After rediscovering my love for writing, I've been sharing across platforms.</p>
+          </div>
+        </div>
+
+        <p class="content-intro">
+          After going through a personal lull period of feeling uninspired (some calls it "languishing"),
+          I have rekindled my past love for writing and content creation.
+        </p>
+
+        <div class="content-grid">
+
+          <div class="content-card">
+            <div class="content-card-platform">
+              <span class="platform-badge platform-lemon8">Lemon8</span>
+              <a href="https://www.lemon8-app.com/@cheryyyylng" target="_blank" rel="noopener" class="platform-link">
+                @cheryyyylng
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+            <p class="content-card-desc">Since my teenage years, I've enjoyed maintaining a blog where I shared stories about my daily life &amp; experiences. My best posts have garnered more than 10k impressions and 100+ saves and likes.</p>
+            <ul class="content-stats">
+              <li><strong>10k+</strong> impressions on top posts</li>
+              <li><strong>100+</strong> saves &amp; likes</li>
+            </ul>
+          </div>
+
+          <div class="content-card">
+            <div class="content-card-platform">
+              <span class="platform-badge platform-instagram">Instagram</span>
+              <a href="https://www.instagram.com/productivitywithc" target="_blank" rel="noopener" class="platform-link">
+                @productivitywithc
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+            <p class="content-card-desc">I share my productivity and Notion learnings on Instagram, with the aim of building a community where we exchange tips, tricks, and ideas to bring more intention and efficiency into our everyday lives.</p>
+            <ul class="content-stats">
+              <li>Productivity &amp; Notion tips</li>
+              <li>Community-focused content</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">03</span>
+          <div>
+            <h2 class="section-title">Let's talk</h2>
+            <p class="section-sub">Open to interesting projects and opportunities.</p>
+          </div>
+        </div>
+
+        <div class="contact-body">
+          <p class="contact-intro">
+            Whether you have a project in mind, a collaboration to discuss, or just want
+            to say hello — my inbox is always open.
+          </p>
+          <a href="mailto:cherylnbk@gmail.com" class="contact-email">
+            cherylnbk@gmail.com
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <ul class="social-links">
+            <li>
+              <a href="https://www.linkedin.com/in/cherylnbk/" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/productivitywithc" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://www.lemon8-app.com/@cheryyyylng" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                Lemon8
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">CN</span>
+      <p>Designed &amp; built by Cheryl Ng &mdash; <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
