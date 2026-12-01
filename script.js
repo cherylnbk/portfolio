@@ -1,21 +1,24 @@
 // Footer year
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // Mobile nav toggle
 const toggle = document.querySelector('.nav-toggle');
 const navMenu = document.getElementById('nav-menu');
 
-toggle.addEventListener('click', () => {
-  const open = navMenu.classList.toggle('open');
-  toggle.setAttribute('aria-expanded', open);
-});
-
-navMenu.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navMenu.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
+if (toggle && navMenu) {
+  toggle.addEventListener('click', () => {
+    const open = navMenu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
   });
-});
+
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
 
 // Active nav link on scroll
 const sections = document.querySelectorAll('section[id]');
@@ -55,3 +58,77 @@ fadeTargets.forEach(el => {
   el.classList.add('fade-in');
   fadeObserver.observe(el);
 });
+
+// ── Career Journey ─────────────────────────────────────────
+const journeyData = [
+  {
+    tag: "Charles & Keith Group",
+    title: "Sales and Operations Associate",
+    company: "Charles & Keith Group",
+    dates: "Sep 2018 – Aug 2019",
+    desc: "My first dive into e-commerce right out of university. Got to grips with how online retail actually operates — from mapping user journeys to commercial analysis and performance tracking."
+  },
+  {
+    tag: "Shopee",
+    title: "Business Development Consultant · Regional Business Development",
+    company: "Shopee",
+    dates: "Sep 2019 – Mar 2022",
+    desc: "Started off managing a portfolio of key merchants and helping them grow their business on the platform. Later transitioned into a regional role, working on an internal automation tool for pricing and assortment checks."
+  },
+  {
+    tag: "Glints",
+    title: "Senior Regional Operations Associate",
+    company: "Glints",
+    dates: "Apr 2022 – Apr 2024",
+    desc: "Classic startup life — wore a lot of hats across product operations, business ops and change management. This is where I really built my foundation in process excellence, change management and user enablement."
+  },
+  {
+    tag: "Public Service Division",
+    title: "Senior Analyst, Change Management",
+    company: "Public Service Division",
+    dates: "May 2024 – Apr 2025",
+    desc: "My first time implementing an enterprise SaaS system at proper scale — a solid learning ground for large-scale stakeholder engagement and structured change management."
+  },
+  {
+    tag: "Shopee",
+    title: "Senior Business Analyst, Regional Operations",
+    company: "Shopee",
+    dates: "Jul 2025 – Nov 2026",
+    desc: "Came back to Shopee but switched things up — moved into anti-fraud, risk and trust & safety. Really opened my eyes to thinking about the business holistically and balancing risk, commercial goals and user experience all at once."
+  }
+];
+
+function initJourney() {
+  const nodes = document.querySelectorAll('button.journey-node');
+  const panel = document.getElementById('journey-panel');
+  if (!nodes.length || !panel) return;
+
+  function showEntry(index) {
+    const d = journeyData[index];
+    panel.classList.add('fading');
+    setTimeout(() => {
+      panel.innerHTML = `
+        <div class="panel-tag">${d.tag}</div>
+        <p class="panel-title">${d.title}</p>
+        <p class="panel-meta">${d.company} &nbsp;·&nbsp; ${d.dates}</p>
+        <p class="panel-desc">${d.desc}</p>
+      `;
+      panel.classList.remove('fading');
+    }, 150);
+  }
+
+  nodes.forEach((node, i) => {
+    node.addEventListener('click', () => {
+      nodes.forEach(n => n.classList.remove('active'));
+      node.classList.add('active');
+      showEntry(i);
+    });
+  });
+
+  // Activate the most recent (last) entry by default
+  const defaultIndex = journeyData.length - 1;
+  nodes[defaultIndex].classList.add('active');
+  showEntry(defaultIndex);
+}
+
+initJourney();

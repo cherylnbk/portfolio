@@ -37,7 +37,7 @@
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         </div>
         <h1 class="gate-title">Professional Work</h1>
-        <p class="gate-desc">This section contains case studies and work samples from my professional career. Please enter the password to continue, or <a href="mailto:cherylnbk@gmail.com">reach out to me</a> to request access.</p>
+        <p class="gate-desc">This section contains work samples from my professional career. Please enter the password to continue, or <a href="mailto:cherylnbk@gmail.com">reach out to me</a> to request access.</p>
         <form id="gate-form" class="gate-form" autocomplete="off">
           <div class="gate-input-wrap">
             <input
@@ -57,59 +57,138 @@
     </section>
 
     <!-- PROTECTED CONTENT (hidden until correct password) -->
-    <section id="protected-content" class="hidden">
+    <div id="protected-content" class="hidden">
 
-      <section class="section hero" style="padding-top: 5rem; padding-bottom: 3rem;">
+      <!-- Page header -->
+      <section class="pro-page-header">
         <div class="container">
-          <p class="hero-greeting">Professional Work</p>
-          <h1 class="hero-name" style="font-size: clamp(2rem, 4vw, 3rem);">Career Case Studies</h1>
-          <p class="hero-bio">A selection of projects and work samples from my professional career in Operations Excellence and Project Management.</p>
-          <a href="index.html" class="btn btn-ghost" style="margin-top: 0.5rem;">← Back to portfolio</a>
+          <p class="pro-breadcrumb">← <a href="index.html">Back to portfolio</a></p>
+          <h1 class="pro-page-title">Work Showcase</h1>
+          <p class="pro-page-sub">A selection of projects and work samples from my professional career in Operations Excellence and Digital Transformation.</p>
         </div>
       </section>
 
-      <section class="section">
+      <!-- ══════════════════════════════════════════
+           PROJECT 1 — GLINTS
+      ═══════════════════════════════════════════ -->
+      <section class="pro-project">
         <div class="container">
-          <div class="section-header">
-            <span class="section-label">01</span>
-            <div>
-              <h2 class="section-title">Work Samples</h2>
-              <p class="section-sub">Add your professional projects here.</p>
+
+          <!-- Project intro -->
+          <div class="pro-intro">
+            <span class="pro-company-tag">Glints · Senior Regional Operations Associate</span>
+            <h2 class="pro-project-title">Self-help &amp; Communication Materials for Internal ATS</h2>
+            <p class="pro-project-overview">One of the key pillars of Glints is its recruitment business. While working as a Senior Operations Associate, I designed and wrote a series of communication materials to inform &gt;500 Recruiters about enhancements to the internal ATS system, <em>Superpowered</em> — with the goal of driving awareness and adoption.</p>
+          </div>
+
+          <!-- Subsection 1a -->
+          <div class="pro-case">
+            <div class="pro-case-left">
+              <span class="pro-platform-pill">Canva</span>
+              <h3 class="pro-case-title">Communication: Newsletter &amp; Videos</h3>
+              <p class="pro-body">I created newsletters &amp; videos shared with Recruiters in a dedicated Slack channel. Previously, updates went out as plain text — I experimented with a more visually engaging format, and it was well-received.</p>
+              <p class="pro-body" style="margin-top:0.75rem;">My focus when crafting each piece:</p>
+              <ol class="pro-list">
+                <li><strong>Communicating the value</strong> — users won't adopt what they don't understand.</li>
+                <li><strong>Conciseness</strong> — Recruiters are busy; every word had to earn its place.</li>
+                <li><strong>Accuracy</strong> — I fact-checked with the Tech team and tested on staging before publishing.</li>
+              </ol>
+            </div>
+            <div class="pro-case-right">
+              <div class="pro-gallery-portrait">
+                <img src="images/glints-superhunter-newsletter.jpg" alt="Superhunter newsletter" class="pro-gallery-img" />
+                <img src="images/glints-candidates-newsletter.jpg" alt="Candidates Page newsletter" class="pro-gallery-img" />
+                <img src="images/glints-supertips-newsletter.jpg" alt="Super-Tips newsletter" class="pro-gallery-img" />
+              </div>
+              <div class="pro-video-wrap">
+                <p class="pro-caption">Aug '22 Product Hype Video</p>
+                <video controls preload="metadata" class="pro-video">
+                  <source src="images/glints-hype-video.mp4" type="video/mp4" />
+                  Your browser does not support video playback.
+                </video>
+              </div>
             </div>
           </div>
 
-          <div class="projects-grid">
-            <!-- Add your professional work cards here -->
-            <article class="project-card project-featured">
-              <div class="project-card-inner">
-                <div class="project-header">
-                  <span class="project-tag">Operations</span>
+          <!-- Subsection 1b -->
+          <div class="pro-case">
+            <div class="pro-case-left">
+              <span class="pro-platform-pill">Lark</span>
+              <h3 class="pro-case-title">Documentation: Product Help Center</h3>
+              <p class="pro-body">I designed and authored the Superpowered Help Center — a one-stop self-help platform for Recruiters to find information quickly. The Wiki covers tool guides with step-by-step instructions and best practices, plus a FAQ page consolidating the most common user questions.</p>
+            </div>
+            <div class="pro-case-right">
+              <div class="pro-gallery-landscape">
+                <img src="images/glints-helpcenter.png" alt="Superpowered Help Center homepage" class="pro-gallery-img pro-gallery-img--wide" />
+                <div class="pro-gallery-row">
+                  <img src="images/glints-superhunter-guide.png" alt="Superhunter guide" class="pro-gallery-img" />
+                  <img src="images/glints-faqs.png" alt="FAQs page" class="pro-gallery-img" />
                 </div>
-                <h3 class="project-title">Project Title</h3>
-                <p class="project-desc">Add a description of this professional project here — the problem, your approach, and the outcome.</p>
-                <ul class="project-tech">
-                  <li>Process Design</li><li>Documentation</li>
-                </ul>
               </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card-inner">
-                <div class="project-header">
-                  <span class="project-tag">Project Management</span>
-                </div>
-                <h3 class="project-title">Project Title</h3>
-                <p class="project-desc">Add a description of this professional project here.</p>
-                <ul class="project-tech">
-                  <li>Cross-functional</li><li>Collaboration</li>
-                </ul>
-              </div>
-            </article>
+            </div>
           </div>
+
         </div>
       </section>
 
-    </section>
+      <!-- ══════════════════════════════════════════
+           PROJECT 2 — PSD
+      ═══════════════════════════════════════════ -->
+      <section class="pro-project pro-project--ruled">
+        <div class="container">
+
+          <!-- Project intro -->
+          <div class="pro-intro">
+            <span class="pro-company-tag">Public Service Division · Senior Analyst, Change Management</span>
+            <h2 class="pro-project-title">Change Management to Onboard New Organisations to a New Platform</h2>
+            <p class="pro-project-overview">PSD is working towards unifying all Statutory Boards onto a common HRIS platform. During my time there, I led various Change Management initiatives to onboard new Statutory Boards, while keeping existing agencies up to date with the latest enhancements.</p>
+          </div>
+
+          <!-- Subsection 2a -->
+          <div class="pro-case">
+            <div class="pro-case-left">
+              <span class="pro-platform-pill">Workday Journeys · Canva</span>
+              <h3 class="pro-case-title">Technical Writing: Onboarding Journey Guide</h3>
+              <p class="pro-body">As part of onboarding two new Statutory Boards, I designed and configured an onboarding journey guide distributed to over 1,000 users. The journey consolidates an onboarding checklist, bite-sized how-to videos, and self-help resources into one place.</p>
+              <p class="pro-body" style="margin-top:0.75rem;">Previously these were sent across multiple EDMs — consolidating them into a single journey page reduced the mental load for users onboarding for the first time.</p>
+            </div>
+            <div class="pro-case-right">
+              <div class="pro-gallery-landscape">
+                <img src="images/workday-welcome.jpg" alt="Welcome Onboard Workday" class="pro-gallery-img pro-gallery-img--wide" />
+                <div class="pro-gallery-row">
+                  <img src="images/workday-checklist.jpg" alt="Onboarding Checklist" class="pro-gallery-img" />
+                  <img src="images/workday-resources.jpg" alt="Additional Help & Resources" class="pro-gallery-img" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subsection 2b -->
+          <div class="pro-case">
+            <div class="pro-case-left">
+              <span class="pro-platform-pill">Canva</span>
+              <h3 class="pro-case-title">Communication: Engagement Collaterals</h3>
+              <p class="pro-body">I created eDMs to inform Super Users of available trainings and to invite HR Leaders of various Statutory Boards to a quarterly engagement session.</p>
+              <p class="pro-body" style="margin-top:0.75rem;">I also conceptualised a space-themed game card for the PSD booth at a Government showcase event, gamifying the interaction to draw visitors to the booth.</p>
+            </div>
+            <div class="pro-case-right">
+              <div class="pro-gallery-portrait">
+                <img src="images/psd-training.jpg" alt="HCM Training eDM" class="pro-gallery-img" />
+                <img src="images/psd-eclinics.jpg" alt="HCM E-Clinics eDM" class="pro-gallery-img" />
+                <img src="images/psd-hrlconnect.jpg" alt="HRL Connect save-the-date" class="pro-gallery-img" />
+              </div>
+              <img src="images/psd-gameboard.jpg" alt="PSD Cumulus space game card" class="pro-gallery-img pro-gallery-img--full" style="margin-top:1rem;" />
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="pro-footer-nav section">
+        <a href="index.html" class="btn btn-ghost">← Back to portfolio</a>
+      </div>
+
+    </div>
 
   </main>
 
@@ -120,11 +199,41 @@
     </div>
   </footer>
 
+  <!-- Lightbox -->
+  <div id="pro-lightbox" class="pro-lightbox" role="dialog" aria-modal="true">
+    <button class="pro-lightbox-close" aria-label="Close">✕</button>
+    <img class="pro-lightbox-img" id="pro-lightbox-img" src="" alt="" />
+  </div>
+
   <script src="script.js"></script>
+  <script>
+    // Lightbox
+    const lightbox    = document.getElementById('pro-lightbox');
+    const lightboxImg = document.getElementById('pro-lightbox-img');
+
+    function openLightbox(src, alt) {
+      lightboxImg.src = src;
+      lightboxImg.alt = alt;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.pro-gallery-img').forEach(img => {
+      img.addEventListener('click', () => openLightbox(img.src, img.alt));
+    });
+
+    document.querySelector('.pro-lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
   <script>
     // ── Password configuration ──────────────────────────────────
     // Change this to your desired password before sharing the site.
-    const CORRECT_PASSWORD = "cheryl2025";
+    const CORRECT_PASSWORD = "cherylngboonkee";
     // ────────────────────────────────────────────────────────────
 
     const SESSION_KEY = "pro_unlocked";
