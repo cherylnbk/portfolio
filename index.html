@@ -19,8 +19,8 @@
     </a>
     <nav id="nav-menu">
       <a href="#about">About</a>
+      <a href="#journey">Journey</a>
       <a href="#projects">Projects</a>
-      <a href="#content">Content</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
@@ -36,17 +36,18 @@
         <div class="hero-text">
           <p class="hero-greeting">👋 Hi, I'm</p>
           <h1 class="hero-name">Cheryl Ng</h1>
-          <p class="hero-tagline">Product &amp; Business Operations | Digital Transformation across Ecommerce, Tech and the Public Sector</p>
+          <p class="hero-tagline">Product &amp; Business Operations | Digital Transformation</p>
           <p class="hero-bio">
             I'm an operations strategist who has worked across technology and public
-            sector organisations, leading business transformation and process improvement
-            in commercial, product and risk teams.
+            sector organisations, leading business transformation, process improvement
+            and product enablement in commercial, product and risk teams.
           </p>
           <p class="hero-bio">
-            My work sits at the intersection of business, product, engineering and
-            operations — bringing structure to ambiguity. Whether redesigning workflows,
-            implementing AI-enabled solutions or leading cross-functional initiatives,
-            I turn complex problems into solutions that teams can adopt with confidence.
+            My work sits at the intersection of business, product and operations —
+            bridging user needs with product direction while bringing structure to
+            ambiguity. Whether redesigning workflows, implementing AI-enabled solutions
+            or leading cross-functional initiatives, I turn complex problems into
+            solutions that teams can adopt with confidence.
           </p>
           <p class="hero-bio">
             I'm particularly interested in how emerging technologies like AI can help
@@ -95,129 +96,238 @@
       </div>
     </section>
 
-    <!-- PERSONAL PROJECTS -->
-    <section id="projects" class="section">
+    <!-- CAREER JOURNEY -->
+    <section id="journey" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-label">01</span>
-          <div>
-            <h2 class="section-title">Personal Projects</h2>
-            <p class="section-sub">Productivity tools and templates I've built and shared publicly.</p>
+        <div class="journey-heading">
+          <h2 class="section-title">Career Journey</h2>
+          <p class="section-sub">Click on a role to explore.</p>
+        </div>
+
+        <div class="journey-scroll">
+          <div class="journey-track">
+
+            <!-- Static: NTU degree (above) -->
+            <div class="journey-node journey-node-static">
+              <div class="node-top">
+                <span class="node-dates">2014 – 2018</span>
+                <span class="node-company">NTU</span>
+                <span class="node-role">Comms Studies (Hons)</span>
+              </div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom"></div>
+            </div>
+
+            <!-- Node 0: Charles & Keith (above) -->
+            <button class="journey-node" data-index="0">
+              <div class="node-top">
+                <span class="node-dates">Sep 2018 – Aug 2019</span>
+                <span class="node-company">Charles &amp; Keith</span>
+                <span class="node-role">Sales &amp; Operations</span>
+              </div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom"></div>
+            </button>
+
+            <!-- Node 1: Shopee Biz Dev (below) -->
+            <button class="journey-node" data-index="1">
+              <div class="node-top"></div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom">
+                <span class="node-dates">Sep 2019 – Mar 2022</span>
+                <span class="node-company">Shopee</span>
+                <span class="node-role">Business Development</span>
+              </div>
+            </button>
+
+            <!-- Node 2: Glints (above) -->
+            <button class="journey-node" data-index="2">
+              <div class="node-top">
+                <span class="node-dates">Apr 2022 – Apr 2024</span>
+                <span class="node-company">Glints</span>
+                <span class="node-role">Regional Operations</span>
+              </div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom"></div>
+            </button>
+
+            <!-- Node 3: PSD (below) -->
+            <button class="journey-node" data-index="3">
+              <div class="node-top"></div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom">
+                <span class="node-dates">May 2024 – Apr 2025</span>
+                <span class="node-company">Public Service Division</span>
+                <span class="node-role">Change Management</span>
+              </div>
+            </button>
+
+            <!-- Node 4: Shopee BA (above) -->
+            <button class="journey-node" data-index="4">
+              <div class="node-top">
+                <span class="node-dates">Jul 2025 – Nov 2026</span>
+                <span class="node-company">Shopee</span>
+                <span class="node-role">Regional Operations</span>
+              </div>
+              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-bottom"></div>
+            </button>
+
           </div>
         </div>
 
-        <div class="projects-grid">
+        <!-- Detail panel (populated by JS) -->
+        <div class="journey-panel" id="journey-panel" aria-live="polite"></div>
 
-          <!-- Locked: Professional Work -->
-          <article class="project-card project-featured project-locked">
-            <div class="project-card-inner">
-              <div class="project-header">
-                <span class="project-tag project-tag-locked">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                  Password Required
-                </span>
-                <span class="locked-badge">Professional Work</span>
-              </div>
-              <h3 class="project-title">Professional Career</h3>
-              <p class="project-desc">Case studies and work samples from my professional career in Operations Excellence and Project Management. Password required to view.</p>
-              <a href="professional.html" class="btn btn-ghost btn-sm">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                Enter password to view
-              </a>
-            </div>
-          </article>
-
-          <!-- Notion: Daily Planning -->
-          <article class="project-card">
-            <div class="project-card-inner">
-              <div class="project-header">
-                <span class="project-tag">Notion Template</span>
-                <div class="project-links">
-                  <a href="https://productivitywithc.gumroad.com/" target="_blank" rel="noopener" aria-label="View on Gumroad" title="Gumroad">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Daily Planner Template</h3>
-              <p class="project-desc">A Notion template to help users plan their day with ease — view your daily schedule and to-dos all in one page, with a built-in notes section accessible at the click of a button.</p>
-              <ul class="project-tech">
-                <li>Notion</li><li>Productivity</li><li>Templates</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Notion: Job Search -->
-          <article class="project-card">
-            <div class="project-card-inner">
-              <div class="project-header">
-                <span class="project-tag">Notion Template</span>
-                <div class="project-links">
-                  <a href="https://productivitywithc.gumroad.com/" target="_blank" rel="noopener" aria-label="View on Gumroad" title="Gumroad">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Job Search Tracker</h3>
-              <p class="project-desc">A Notion template to help users track their job applications more efficiently — keep all your applications, statuses, and follow-ups organised in one place.</p>
-              <ul class="project-tech">
-                <li>Notion</li><li>Productivity</li><li>Templates</li>
-              </ul>
-            </div>
-          </article>
-
-        </div>
       </div>
     </section>
 
-    <!-- CONTENT CREATION -->
-    <section id="content" class="section section-alt">
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">02</span>
           <div>
-            <h2 class="section-title">Content Creation</h2>
-            <p class="section-sub">After rediscovering my love for writing, I've been sharing across platforms.</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-sub">A selection of work spanning professional practice, AI automation and content.</p>
           </div>
         </div>
 
-        <p class="content-intro">
-          After going through a personal lull period of feeling uninspired (some calls it "languishing"),
-          I have rekindled my past love for writing and content creation.
-        </p>
-
-        <div class="content-grid">
-
-          <div class="content-card">
-            <div class="content-card-platform">
-              <span class="platform-badge platform-lemon8">Lemon8</span>
-              <a href="https://www.lemon8-app.com/@cheryyyylng" target="_blank" rel="noopener" class="platform-link">
-                @cheryyyylng
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <p class="content-card-desc">Since my teenage years, I've enjoyed maintaining a blog where I shared stories about my daily life &amp; experiences. My best posts have garnered more than 10k impressions and 100+ saves and likes.</p>
-            <ul class="content-stats">
-              <li><strong>10k+</strong> impressions on top posts</li>
-              <li><strong>100+</strong> saves &amp; likes</li>
-            </ul>
+        <!-- ── Professional Work ── -->
+        <div class="subsection">
+          <p class="subsection-label">Professional Work</p>
+          <div class="projects-grid">
+            <article class="project-card project-featured project-locked">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag project-tag-locked">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    Password Required
+                  </span>
+                  <span class="locked-badge">Professional Work</span>
+                </div>
+                <h3 class="project-title">Professional Career</h3>
+                <p class="project-desc">A portfolio of change communications, process documentation and a knowledge base portal from my professional career in Operations Excellence and Change Management. Password required to view.</p>
+                <a href="professional.html" class="btn btn-ghost btn-sm">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Enter password to view
+                </a>
+              </div>
+            </article>
           </div>
-
-          <div class="content-card">
-            <div class="content-card-platform">
-              <span class="platform-badge platform-instagram">Instagram</span>
-              <a href="https://www.instagram.com/productivitywithc" target="_blank" rel="noopener" class="platform-link">
-                @productivitywithc
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <p class="content-card-desc">I share my productivity and Notion learnings on Instagram, with the aim of building a community where we exchange tips, tricks, and ideas to bring more intention and efficiency into our everyday lives.</p>
-            <ul class="content-stats">
-              <li>Productivity &amp; Notion tips</li>
-              <li>Community-focused content</li>
-            </ul>
-          </div>
-
         </div>
+
+        <!-- ── Personal Projects ── -->
+        <div class="subsection">
+          <p class="subsection-label">Personal Projects</p>
+          <div class="projects-grid">
+
+            <!-- AI: Job Search Tracker -->
+            <article class="project-card project-expandable">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag">AI Automation</span>
+                  <span class="expand-hint">Hover to expand</span>
+                </div>
+                <h3 class="project-title">Automated Job Search Tracker</h3>
+                <p class="project-desc">An automated workflow that monitors email updates, extracts application statuses and maintains a centralised job application tracker.</p>
+                <ul class="project-tech">
+                  <li>Claude</li><li>Email Automation</li><li>Workflow</li>
+                </ul>
+                <div class="project-expand">
+                  <div class="expand-row">
+                    <span class="expand-label">Pain point</span>
+                    <p>Manually tracking job applications across multiple emails and platforms was time-consuming and error-prone, making it easy to miss follow-ups or lose track of statuses.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">How I built it</span>
+                    <p>Leveraged Claude Co-work to build an automated workflow that reads incoming emails, extracts relevant application information and writes it to a centralised tracker — no manual input required.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">End product</span>
+                    <p>A self-updating job application tracker that consolidates all statuses in one place, reducing manual effort and ensuring no update falls through the cracks.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI: Stock Price Monitoring -->
+            <article class="project-card project-expandable">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag">AI Automation</span>
+                  <span class="expand-hint">Hover to expand</span>
+                </div>
+                <h3 class="project-title">Stock Price Monitoring</h3>
+                <p class="project-desc">An automated stock monitoring workflow that tracks price movements against predefined thresholds and delivers timely notifications.</p>
+                <ul class="project-tech">
+                  <li>Yahoo Finance</li><li>Claude</li><li>Telegram</li><li>Make</li>
+                </ul>
+                <div class="project-expand">
+                  <div class="expand-row">
+                    <span class="expand-label">Pain point</span>
+                    <p>Keeping track of stock price movements required constantly checking multiple platforms, making it difficult to act on changes in a timely manner.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">How I built it</span>
+                    <p>Built a Make workflow integrating Yahoo Finance for live price data and Claude for analysis, triggering Telegram notifications automatically when stocks hit predefined thresholds.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">End product</span>
+                    <p>A real-time alert system that delivers Telegram notifications whenever monitored stocks cross target prices — no manual monitoring needed.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI: Expense Tracking -->
+            <article class="project-card project-expandable">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag">AI Automation</span>
+                  <span class="expand-hint">Hover to expand</span>
+                </div>
+                <h3 class="project-title">Expense Tracking Automation</h3>
+                <p class="project-desc">An automated expense tracking solution that consolidates credit card transactions and manual payment records into a centralised tracker.</p>
+                <ul class="project-tech">
+                  <li>Gmail</li><li>Google Sheets</li><li>Google Apps Script</li><li>iPhone Shortcuts</li><li>Gemini</li>
+                </ul>
+                <div class="project-expand">
+                  <div class="expand-row">
+                    <span class="expand-label">Pain point</span>
+                    <p>Logging expenses manually into a free app was tedious and time-consuming — and the ads didn't help. I wanted a cleaner, automated solution that worked across payment methods.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">How I built it</span>
+                    <p>Used Google Apps Script to parse credit card transaction emails from Gmail and write them directly to Google Sheets. For manual cash or PayNow payments, an iPhone Shortcut lets me log entries on the go. When a transaction doesn't match a predefined category, Gemini steps in to suggest the most appropriate one.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">End product</span>
+                    <p>A fully automated expense tracker that pulls credit card transactions from Gmail and manual entries from iPhone Shortcuts into a consolidated Google Sheets dashboard — with Gemini handling any edge cases in categorisation.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- TikTok / Content Creation -->
+            <article class="project-card">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <span class="project-tag project-tag-tiktok">Content Creation</span>
+                  <a href="https://www.tiktok.com/@productivitywithc" target="_blank" rel="noopener" class="project-link-icon" title="TikTok">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+                <h3 class="project-title">@productivitywithc on TikTok</h3>
+                <p class="project-desc">I share productivity tips, Notion learnings and AI tools with the aim of building a community where we exchange ideas to bring more intention and efficiency into our everyday lives.</p>
+                <ul class="project-tech">
+                  <li>TikTok</li><li>Productivity</li><li>AI Tools</li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -225,7 +335,6 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">03</span>
           <div>
             <h2 class="section-title">Let's talk</h2>
             <p class="section-sub">Open to interesting projects and opportunities.</p>
@@ -249,15 +358,9 @@
               </a>
             </li>
             <li>
-              <a href="https://www.instagram.com/productivitywithc" target="_blank" rel="noopener">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                Instagram
-              </a>
-            </li>
-            <li>
-              <a href="https://www.lemon8-app.com/@cheryyyylng" target="_blank" rel="noopener">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-                Lemon8
+              <a href="https://www.tiktok.com/@productivitywithc" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                TikTok
               </a>
             </li>
           </ul>
@@ -270,7 +373,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-logo">CN</span>
-      <p>Designed &amp; built by Cheryl Ng &mdash; <span id="year"></span></p>
+      <p>Designed by Cheryl Ng, Built by Claude &mdash; <span id="year"></span></p>
     </div>
   </footer>
 
