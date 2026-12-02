@@ -66,14 +66,14 @@ const journeyData = [
     title: "Sales and Operations Associate",
     company: "Charles & Keith Group",
     dates: "Sep 2018 – Aug 2019",
-    desc: "My first dive into e-commerce right out of university. Got to grips with how online retail actually operates — from mapping user journeys to commercial analysis and performance tracking."
+    desc: "My first dive into e-commerce right out of university. Got a sense of how online retail actually operates — from mapping user journeys to commercial analysis and performance tracking."
   },
   {
     tag: "Shopee",
     title: "Business Development Consultant · Regional Business Development",
     company: "Shopee",
     dates: "Sep 2019 – Mar 2022",
-    desc: "Started off managing a portfolio of key merchants and helping them grow their business on the platform. Later transitioned into a regional role, working on an internal automation tool for pricing and assortment checks."
+    desc: "Started off managing a portfolio of key merchants and helping them grow their business on the platform. Later transitioned into a regional role, working on an internal automation tool for pricing and assortment checks — to ease the exact pains I'd experienced as an account manager myself."
   },
   {
     tag: "Glints",
