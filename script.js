@@ -86,7 +86,7 @@ const journeyData = [
     company: "Shopee",
     dates: "Sep 2019 – Mar 2022",
     desc: "Started off managing a portfolio of key merchants and helping them grow their business on the platform. Later transitioned into a regional role, working on an internal automation tool for pricing and assortment checks — to ease the exact pains I'd experienced as an account manager myself.",
-    skills: ["🤝 Account management", "📈 Business development", "⚙️ Process automation"]
+    skills: ["🤝 Account management", "📈 Business development", "⚙️ Process automation", "🖥️ Platform operations", "⚡ Tech-enabled process optimisation"]
   },
   {
     avatar: "👩‍🔧",
@@ -114,7 +114,7 @@ const journeyData = [
     company: "Shopee",
     dates: "Jul 2025 – Nov 2026",
     desc: "Came back to Shopee but switched things up — moved into anti-fraud, risk and trust & safety. Really opened my eyes to thinking about the business holistically and balancing risk, commercial goals and user experience all at once.",
-    skills: ["🛡️ Risk management", "🔍 Anti-fraud", "🔒 Trust & safety", "🖥️ Platform operations", "🎯 Operational excellence", "⚡ Tech-enabled process optimisation"]
+    skills: ["🛡️ Risk management", "🔍 Anti-fraud", "🔒 Trust & safety"]
   }
 ];
 
