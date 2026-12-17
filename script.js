@@ -62,6 +62,16 @@ fadeTargets.forEach(el => {
 // ── Career Journey ─────────────────────────────────────────
 const journeyData = [
   {
+    avatar: "👩‍🎓",
+    tag: "NTU",
+    title: "Communication Studies (Hons)",
+    company: "Nanyang Technological University",
+    dates: "2014 – 2018",
+    desc: "",
+    skills: ["💬 Communication"]
+  },
+  {
+    avatar: "👩‍💼",
     tag: "Charles & Keith Group",
     title: "Sales and Operations Associate",
     company: "Charles & Keith Group",
@@ -70,6 +80,7 @@ const journeyData = [
     skills: ["🛒 E-commerce", "🗺️ User journey mapping", "📊 Commercial analysis"]
   },
   {
+    avatar: "👩‍💻",
     tag: "Shopee",
     title: "Business Development Consultant · Regional Business Development",
     company: "Shopee",
@@ -78,14 +89,16 @@ const journeyData = [
     skills: ["🤝 Account management", "📈 Business development", "⚙️ Process automation"]
   },
   {
+    avatar: "👩‍🔧",
     tag: "Glints",
     title: "Senior Regional Operations Associate",
     company: "Glints",
     dates: "Apr 2022 – Apr 2024",
     desc: "Classic startup life — wore a lot of hats across product operations, business ops and change management. This is where I really built my foundation in process excellence, change management and user enablement.",
-    skills: ["🧩 Product operations", "🛠️ Process excellence", "🔄 Change management", "🚀 User enablement"]
+    skills: ["🧩 Product operations", "🛠️ Process excellence", "🔄 Change management", "🚀 User enablement", "📚 Knowledge management"]
   },
   {
+    avatar: "👩‍🏫",
     tag: "Public Service Division",
     title: "Senior Analyst, Change Management",
     company: "Public Service Division",
@@ -94,12 +107,14 @@ const journeyData = [
     skills: ["☁️ Enterprise SaaS implementation", "👥 Stakeholder engagement"]
   },
   {
+    avatar: "🕵️‍♀️",
+    badge: "🖥️",
     tag: "Shopee",
     title: "Senior Business Analyst, Regional Operations",
     company: "Shopee",
     dates: "Jul 2025 – Nov 2026",
     desc: "Came back to Shopee but switched things up — moved into anti-fraud, risk and trust & safety. Really opened my eyes to thinking about the business holistically and balancing risk, commercial goals and user experience all at once.",
-    skills: ["🛡️ Risk management", "🔍 Anti-fraud", "🔒 Trust & safety"]
+    skills: ["🛡️ Risk management", "🔍 Anti-fraud", "🔒 Trust & safety", "🖥️ Platform operations", "🎯 Operational excellence", "⚡ Tech-enabled process optimisation"]
   }
 ];
 
@@ -108,12 +123,41 @@ function initJourney() {
   const panel = document.getElementById('journey-panel');
   if (!nodes.length || !panel) return;
 
-  const chips = (list, cls) =>
-    list.map(skill => `<li class="skill-chip ${cls}">${skill}</li>`).join('');
+  const walker = document.getElementById('journey-walker');
+  const person = walker.querySelector('.walker-person');
+  const badge = walker.querySelector('.walker-badge');
+  const scroller = document.querySelector('.journey-scroll');
+  let current = null, walkTimer, swapTimer;
+
+  function moveWalker(index) {
+    walker.style.left = (nodes[index].offsetLeft + nodes[index].offsetWidth / 2) + 'px';
+  }
+
+  function select(index, smooth) {
+    nodes.forEach((n, i) => {
+      n.classList.toggle('active', i === index);
+      n.classList.toggle('passed', i < index);
+    });
+    moveWalker(index);
+    clearTimeout(walkTimer);
+    clearTimeout(swapTimer);
+    const avatar = journeyData[index].avatar;
+    badge.textContent = journeyData[index].badge || '';
+    if (current === null) {
+      person.textContent = avatar;
+    } else if (current !== index) {
+      person.classList.add('walking');
+      swapTimer = setTimeout(() => { person.textContent = avatar; }, 400);
+      walkTimer = setTimeout(() => person.classList.remove('walking'), 800);
+    }
+    const x = nodes[index].offsetLeft + nodes[index].offsetWidth / 2;
+    scroller.scrollTo({ left: x - scroller.clientWidth / 2, behavior: smooth ? 'smooth' : 'auto' });
+    current = index;
+    showEntry(index);
+  }
 
   function showEntry(index) {
     const d = journeyData[index];
-    const earlier = journeyData.slice(0, index).flatMap(e => e.skills);
     panel.classList.add('fading');
     setTimeout(() => {
       panel.innerHTML = `
@@ -123,10 +167,7 @@ function initJourney() {
         <p class="panel-desc">${d.desc}</p>
         <div class="panel-skills">
           <p class="panel-skills-label">Skills gained</p>
-          <ul class="panel-skills-list">${chips(d.skills, 'is-new')}</ul>
-          ${earlier.length ? `
-            <p class="panel-skills-label">Built on</p>
-            <ul class="panel-skills-list">${chips(earlier, 'is-earlier')}</ul>` : ''}
+          <ul class="panel-skills-list">${d.skills.map(s => `<li class="skill-chip">${s}</li>`).join('')}</ul>
         </div>
       `;
       panel.classList.remove('fading');
@@ -134,17 +175,13 @@ function initJourney() {
   }
 
   nodes.forEach((node, i) => {
-    node.addEventListener('click', () => {
-      nodes.forEach(n => n.classList.remove('active'));
-      node.classList.add('active');
-      showEntry(i);
-    });
+    node.addEventListener('click', () => select(i, true));
   });
+  window.addEventListener('resize', () => moveWalker(current));
 
   // Activate the most recent (last) entry by default
   const defaultIndex = journeyData.length - 1;
-  nodes[defaultIndex].classList.add('active');
-  showEntry(defaultIndex);
+  select(defaultIndex, false);
 }
 
 initJourney();

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
 
@@ -106,33 +106,37 @@
 
         <div class="journey-scroll">
           <div class="journey-track">
+            <div class="journey-walker" id="journey-walker" aria-hidden="true">
+              <span class="walker-person"></span>
+              <span class="walker-badge"></span>
+            </div>
 
-            <!-- Static: NTU degree (above) -->
-            <div class="journey-node journey-node-static">
+            <!-- NTU (above) -->
+            <button class="journey-node">
               <div class="node-top">
                 <span class="node-dates">2014 – 2018</span>
                 <span class="node-company">NTU</span>
                 <span class="node-role">Comms Studies (Hons)</span>
               </div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">💬</div></div>
               <div class="node-bottom"></div>
-            </div>
+            </button>
 
             <!-- Node 0: Charles & Keith (above) -->
-            <button class="journey-node" data-index="0">
+            <button class="journey-node">
               <div class="node-top">
                 <span class="node-dates">Sep 2018 – Aug 2019</span>
                 <span class="node-company">Charles &amp; Keith</span>
                 <span class="node-role">Sales &amp; Operations</span>
               </div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">🛒</div></div>
               <div class="node-bottom"></div>
             </button>
 
             <!-- Node 1: Shopee Biz Dev (below) -->
-            <button class="journey-node" data-index="1">
+            <button class="journey-node">
               <div class="node-top"></div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">⚙️</div></div>
               <div class="node-bottom">
                 <span class="node-dates">Sep 2019 – Mar 2022</span>
                 <span class="node-company">Shopee</span>
@@ -141,20 +145,20 @@
             </button>
 
             <!-- Node 2: Glints (above) -->
-            <button class="journey-node" data-index="2">
+            <button class="journey-node">
               <div class="node-top">
                 <span class="node-dates">Apr 2022 – Apr 2024</span>
                 <span class="node-company">Glints</span>
                 <span class="node-role">Regional Operations</span>
               </div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">🛠️</div></div>
               <div class="node-bottom"></div>
             </button>
 
             <!-- Node 3: PSD (below) -->
-            <button class="journey-node" data-index="3">
+            <button class="journey-node">
               <div class="node-top"></div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">☁️</div></div>
               <div class="node-bottom">
                 <span class="node-dates">May 2024 – Apr 2025</span>
                 <span class="node-company">Public Service Division</span>
@@ -163,13 +167,13 @@
             </button>
 
             <!-- Node 4: Shopee BA (above) -->
-            <button class="journey-node" data-index="4">
+            <button class="journey-node">
               <div class="node-top">
                 <span class="node-dates">Jul 2025 – Nov 2026</span>
                 <span class="node-company">Shopee</span>
                 <span class="node-role">Regional Operations</span>
               </div>
-              <div class="node-dot-wrap"><div class="node-dot"></div></div>
+              <div class="node-dot-wrap"><div class="node-dot">🛡️</div></div>
               <div class="node-bottom"></div>
             </button>
 
@@ -380,6 +384,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

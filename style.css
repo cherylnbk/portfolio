@@ -1250,6 +1250,46 @@ ul, ol { list-style: none; }
 .journey-scroll::-webkit-scrollbar-track { background: transparent; }
 .journey-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
 
+/* Person walking along the timeline */
+.journey-walker {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  z-index: 2;
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  border: 2px solid var(--accent-ink);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(79,70,229,0.12);
+  transform: translate(-50%, -50%);
+  transition: left 0.8s ease-in-out;
+  pointer-events: none;
+}
+.walker-badge {
+  position: absolute;
+  right: -8px;
+  bottom: -6px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  background: var(--bg);
+  border: 2px solid var(--accent-ink);
+  border-radius: 50%;
+}
+.walker-badge:empty { display: none; }
+.walker-person { display: inline-block; font-size: 1.9rem; line-height: 1; }
+.walker-person.walking { animation: walk-bob 0.27s ease-in-out infinite; }
+@keyframes walk-bob { 50% { transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .journey-walker { transition: none; }
+  .walker-person.walking { animation: none; }
+}
+
 /* The horizontal track itself */
 .journey-track {
   display: flex;
@@ -1325,27 +1365,27 @@ ul, ol { list-style: none; }
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  height: 58px;
 }
 .node-dot {
-  width: 14px;
-  height: 14px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
   border-radius: 50%;
   background: var(--bg);
   border: 2px solid var(--border);
-  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  transition: border-color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
 }
 
 /* Hover / active states */
 .journey-node:hover .node-dot {
   border-color: var(--accent-ink);
-  transform: scale(1.15);
+  transform: scale(1.1);
 }
-.journey-node.active .node-dot {
-  background: var(--accent-ink);
-  border-color: var(--accent-ink);
-  transform: scale(1.25);
-  box-shadow: 0 0 0 4px rgba(79,70,229,0.15);
-}
+.journey-node.passed .node-dot { border-color: rgba(79,70,229,0.35); }
+.journey-node.active .node-dot { opacity: 0; }
 .journey-node.active .node-company { color: var(--accent-ink); }
 .journey-node.active .node-dates { color: var(--accent-ink); opacity: 0.8; }
 
@@ -1399,29 +1439,14 @@ ul, ol { list-style: none; }
   margin-bottom: 0.5rem;
 }
 .panel-skills-list { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; }
-.panel-skills-list + .panel-skills-label { margin-top: 1rem; }
 .skill-chip {
   font-size: 0.75rem;
   font-weight: 500;
   border-radius: 999px;
   padding: 0.3em 0.75em;
-  border: 1px solid var(--border);
-}
-.skill-chip.is-new {
   color: var(--accent-ink);
   background: rgba(79,70,229,0.08);
-  border-color: rgba(79,70,229,0.2);
-}
-.skill-chip.is-earlier { color: var(--text-muted); background: var(--bg); }
-
-/* Static (non-interactive) node — e.g. university */
-.journey-node-static {
-  pointer-events: none;
-  opacity: 0.55;
-}
-.journey-node-static .node-dot {
-  background: var(--bg-alt);
-  border-style: dashed;
+  border: 1px solid rgba(79,70,229,0.2);
 }
 
 /* Mobile: shrink nodes a bit */
