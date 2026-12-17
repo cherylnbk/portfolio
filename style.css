@@ -1389,6 +1389,31 @@ ul, ol { list-style: none; }
   line-height: 1.6;
 }
 
+.panel-skills { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.panel-skills-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+.panel-skills-list { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; }
+.panel-skills-list + .panel-skills-label { margin-top: 1rem; }
+.skill-chip {
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0.3em 0.75em;
+  border: 1px solid var(--border);
+}
+.skill-chip.is-new {
+  color: var(--accent-ink);
+  background: rgba(79,70,229,0.08);
+  border-color: rgba(79,70,229,0.2);
+}
+.skill-chip.is-earlier { color: var(--text-muted); background: var(--bg); }
+
 /* Static (non-interactive) node — e.g. university */
 .journey-node-static {
   pointer-events: none;
