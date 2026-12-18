@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
 
@@ -312,8 +312,45 @@
               </div>
             </article>
 
+            <!-- Product build: HIP Helper (work in progress) -->
+            <article class="project-card project-expandable">
+              <div class="project-card-inner">
+                <div class="project-header">
+                  <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+                    <span class="project-tag">Product Build</span>
+                    <span class="project-tag project-tag-wip">Work in progress</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <span class="expand-hint">Hover to expand</span>
+                    <a href="https://hiphelper.pages.dev" target="_blank" rel="noopener" class="project-link-icon" title="Visit HIP Helper">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                  </div>
+                </div>
+                <h3 class="project-title">HIP Helper</h3>
+                <p class="project-desc">A free guide for HDB residents going through the Home Improvement Programme (HIP), with a day-by-day guide to the works, nearby places to stay, shower and do laundry, and a preparation checklist.</p>
+                <ul class="project-tech">
+                  <li>Claude</li><li>Cloudflare Pages</li><li>Google Forms</li><li>Open Data</li>
+                </ul>
+                <div class="project-expand">
+                  <div class="expand-row">
+                    <span class="expand-label">Pain point</span>
+                    <p>When my own block went through HIP, I couldn't find a single place that explained what living through it is like, or where to stay, shower or do laundry nearby. Most residents end up piecing it together from friends and long Reddit threads.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">The solution</span>
+                    <p>HIP Helper puts it all in one place: a day-by-day guide to the works, a map search for nearby hotels, laundromats and gyms, and a preparation checklist. Residents can also share tips, suggest places to stay, and rate dust and noise in a HIP Pain Index that shows on the site.</p>
+                  </div>
+                  <div class="expand-row">
+                    <span class="expand-label">How I built it</span>
+                    <p>Built with Claude as an AI partner, combining my own HIP experience with HDB guidance and residents' accounts online. I owned the product decisions, from content and structure to testing and design iterations. To keep running costs at zero, it's a static site with a monthly automated refresh from open data, and a Google Form for community input that I review before tips go live.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
             <!-- TikTok / Content Creation -->
-            <article class="project-card">
+            <article class="project-card project-wide">
               <div class="project-card-inner">
                 <div class="project-header">
                   <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
