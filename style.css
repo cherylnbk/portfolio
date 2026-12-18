@@ -688,7 +688,10 @@ ul, ol { list-style: none; }
 }
 
 /* Work in progress tag */
+.project-visit { align-self: flex-start; margin-top: 0.75rem; }
+.project-header:has(.project-tag-wip) .expand-hint { white-space: nowrap; }
 .project-tag-wip {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   gap: 0.4em;
